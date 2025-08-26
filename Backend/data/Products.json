@@ -1,0 +1,33 @@
+[
+  { "id": 1, "name": "Product 1", "price": 100, "description": "Description of Product 1" },
+  { "id": 2, "name": "Product 2", "price": 200, "description": "Description of Product 2" },
+  { "id": 3, "name": "Product 3", "price": 300, "description": "Description of Product 3" },
+  { "id": 1, "name": "Laptop Pro 15", "price": 1200 },
+  { "id": 2, "name": "Wireless Mouse", "price": 25 },
+  { "id": 3, "name": "Mechanical Keyboard", "price": 80 },
+  { "id": 4, "name": "USB-C Hub", "price": 45 },
+  { "id": 5, "name": "Gaming Monitor 27\"", "price": 300 },
+  { "id": 6, "name": "Webcam HD", "price": 60 },
+  { "id": 7, "name": "External SSD 1TB", "price": 150 },
+  { "id": 8, "name": "Smartphone X", "price": 999 },
+  { "id": 9, "name": "Tablet Plus", "price": 650 },
+  { "id": 10, "name": "Bluetooth Speaker", "price": 70 },
+  { "id": 11, "name": "Noise Cancelling Headphones", "price": 200 },
+  { "id": 12, "name": "Smartwatch Series 5", "price": 350 },
+  { "id": 13, "name": "Gaming Chair", "price": 180 },
+  { "id": 14, "name": "Desk Lamp LED", "price": 40 },
+  { "id": 15, "name": "VR Headset", "price": 450 },
+  { "id": 16, "name": "Graphics Tablet", "price": 120 },
+  { "id": 17, "name": "Wireless Earbuds", "price": 60 },
+  { "id": 18, "name": "Router AC1200", "price": 80 },
+  { "id": 19, "name": "Portable Charger 20000mAh", "price": 50 },
+  { "id": 20, "name": "Fitness Tracker", "price": 90 },
+  { "id": 21, "name": "4K Action Camera", "price": 220 },
+  { "id": 22, "name": "Smart Light Bulb", "price": 25 },
+  { "id": 23, "name": "Laptop Stand", "price": 35 },
+  { "id": 24, "name": "HDMI Cable 2m", "price": 15 },
+  { "id": 25, "name": "Smart Door Lock", "price": 150 }
+]
+
+
+
